@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Odds on me</title>
+<meta name="claude:search" content="A personal finance tracker in the spirit of Monarch: net worth, spending against last month, cash flow, budgets, goals, accounts, upcoming bills and transactions on calm, warm cards. You add or import transactions, and it forecasts how likely each budget and goal is by simulating your own spending. A Markets tab, like Kalshi, lets you call Yes or No with play points. Phone-first. Also: budget app, expense tracker, cash forecast.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1 id="brand">Odds on me</h1>
+    <button id="gear" class="icon" data-do="sheet:settings" aria-label="Settings" hidden><svg class="i" viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button>
+  </header>
+  <div id="strip" role="status" hidden></div>
+  <main id="main" tabindex="-1"><p class="wait">Opening your finances…</p></main>
+  <nav id="nav" hidden aria-label="Main"></nav>
+</div>
+<dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="tip" hidden></div>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
